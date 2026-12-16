@@ -1,0 +1,5 @@
+# Patch layer for @local/dsh-router-extras.
+# The row id is also the Settings namespace the Plugins page opens for it.
+- insert:
+    - id: router-extras
+      name: '@local/dsh-router-extras'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Router extras",
+    "description": "Round-robin key pools and a Cloudflare relay for provider traffic.",
+    "detail": "docs/DETAIL.md"
+  }
+}
